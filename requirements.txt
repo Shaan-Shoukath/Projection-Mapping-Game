@@ -1,0 +1,4 @@
+# Core dependencies for Projection Mapping App Suite
+pygame>=2.5.0,<3.0.0
+numpy>=1.24.0,<2.0.0
+opencv-python>=4.8.1,<5.0.0
